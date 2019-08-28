@@ -19,8 +19,9 @@ To not loose track of what is implemented and what not, lets maintain a small li
 3. User can note progress in the list view of the ongoing week
 4. User can expand a challenge and see the whole duration calender and log also days in previous weeks
 5. User can set the status on each day to: complete, fail or skip
-6. User can see a leaderboard of the challenge when expanded (if there is more than one person in the challenge)
+6. Users can see the progress of the challenge indicated by the progress bar at the bottom of each challenge
+7. User can see a leaderboard of the challenge when expanded (if there is more than one person in the challenge)
 
-7. User can see a Daily view of his habits for ease of view and for easier "ticking them off" when completed
+8. User can see a Daily view of his habits for ease of view and for easier "ticking them off" when completed
 
-8. User can browse and join public challenges
+9. User can browse and join public challenges
